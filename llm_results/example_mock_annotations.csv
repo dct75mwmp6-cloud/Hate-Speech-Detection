@@ -1,0 +1,4 @@
+sno,model,prompt_type,prediction,p_hate,model_confidence,log_odds,label_mass,top_token
+1,example-model,example-prompt,hate,0.8,0.8,1.3863,1.0,hate
+3,example-model,example-prompt,non-hate,0.3,0.7,-0.8473,1.0,non-hate
+4,example-model,example-prompt,hate,0.6,0.6,0.4055,1.0,hate
